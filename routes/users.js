@@ -2,7 +2,6 @@
 const express = require('express');
 const router = express.Router();
 const User = require('../models/User');
-
 // GET /api/users — список всех пользователей
 router.get('/', async (req, res) => {
   try {
@@ -12,7 +11,6 @@ router.get('/', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 // GET /api/users/:id — пользователь по ID
 router.get('/:id', async (req, res) => {
   try {
@@ -25,7 +23,6 @@ router.get('/:id', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 // PUT /api/users/:id — обновление пользователя
 router.put('/:id', async (req, res) => {
   try {
@@ -46,7 +43,6 @@ router.put('/:id', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 // DELETE /api/users/:id — удаление пользователя
 router.delete('/:id', async (req, res) => {
   try {
@@ -59,5 +55,4 @@ router.delete('/:id', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 module.exports = router;
