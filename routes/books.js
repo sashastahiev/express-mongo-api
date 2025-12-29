@@ -2,7 +2,6 @@
 const express = require('express');
 const router = express.Router();
 const Book = require('../models/Book');
-
 // GET /api/books — список всех книг
 router.get('/', async (req, res) => {
   try {
@@ -12,7 +11,6 @@ router.get('/', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 // GET /api/books/:id — книга по ID
 router.get('/:id', async (req, res) => {
   try {
@@ -25,7 +23,6 @@ router.get('/:id', async (req, res) => {
     res.status(500).json({ message: 'Ошибка сервера' });
   }
 });
-
 // PUT /api/books/:id — обновление книги
 router.put('/:id', async (req, res) => {
   try {
